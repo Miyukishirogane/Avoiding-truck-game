@@ -1,0 +1,29 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+*.lib
+*.so
+*.dylib
+
+# Dev-C++ generated files
+*.layout
+*.depend
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep source, project config, and bundled BGI headers tracked
